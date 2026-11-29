@@ -6,3 +6,6 @@ build-backend = "setuptools.build_meta"
 name = "rl-framework"
 version = "0.2.0"
 dependencies = ["torch", "numpy", "gymnasium"]
+
+[tool.setuptools.packages.find]
+include = ["rl_framework*"]

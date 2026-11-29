@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=64.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "rl-framework"
-version = "0.2.0"
-dependencies = ["torch", "numpy", "gymnasium"]
+name = "deeplearning"
+version = "0.1.0"
 
 [tool.setuptools.packages.find]
-include = ["rl_framework*"]
+where = ["."]
+include = ["Helpers*"]
